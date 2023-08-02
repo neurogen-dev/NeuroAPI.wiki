@@ -1,4 +1,4 @@
-## Chimera API:
+## Chimera API
 Предоставляет доступ к моделям:
 
 * gpt-3.5-turbo-16k
@@ -20,7 +20,7 @@
 
 * Пользуемся chimera моделями. 
 
-## PurGPT API:
+## PurGPT API
 
 Предоставляет доступ к моделям:
 
@@ -41,7 +41,7 @@
 
 * Полученный ключ запишите в config.json в строке purgpt_api_key
 
-## Chatty API:
+## Chatty API
 
 Предоставляет доступ к моделям:
 
