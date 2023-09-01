@@ -1,6 +1,6 @@
 ## Portable version
 
-This option is perfect for those who don't want to bother with installation. Simply launch and enjoy automatic updates with just one click! [Download the archive](https://github.com/Em1tSan/NeuroGPT/releases/download/v1.3.0/NeuroGPT-Portable.v1.3.7z) and unpack it into a folder whose path does not contain Cyrillic. To start, open `start_portable_webui` file. Wait for the necessary components to load, the program will automatically open in your default browser.
+This option is perfect for those who don't want to bother with installation. Simply launch and enjoy automatic updates with just one click! [Download the archive](https://github.com/Em1tSan/NeuroGPT/releases/download/v1.4.3/NeuroGPT-portable-installer.zip) and unpack it into a folder whose path does not contain Cyrillic. To start, open `start_portable_webui` file. Wait for the necessary components to load, the program will automatically open in your default browser.
 
 > When using Mozilla Firefox, an error related to the profile occurs. In this case, type localhost:7860 manually in the browser's address bar.
 
