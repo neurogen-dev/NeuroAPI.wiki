@@ -17,7 +17,7 @@ _Как получить ключ:_
 * Затем в discord будет написано "Verification successful on NagaAI"
 
 ![img](https://github.com/NealBelov/screenshots/blob/main/img_005.png?raw=true)
-* Зайти в канал [#bot](https://discord.com/channels/1145994888006086696/1148256538058825818) и написать команду /key get
+* Зайти на канал [#bot](https://discord.com/channels/1145994888006086696/1148256538058825818) и написать команду /key get
 
 ![img](https://github.com/NealBelov/screenshots/blob/main/img_002.png?raw=true)
 * Скопировать ключ и вставить сверху в файле config.json
