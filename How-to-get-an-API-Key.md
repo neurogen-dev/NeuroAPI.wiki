@@ -1,4 +1,4 @@
-A detailed and simple guide to get keys from third-party API services. You can use their models if ours are inactive.
+A detailed and simple guide to get keys from third-party API services. You can use their models as backups in case our models are not functioning.
 ***
 ### NagaAI (ChimeraGPT)
 
