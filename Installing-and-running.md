@@ -49,7 +49,7 @@ This project only supports Python language version up to 3.10. That is, it is NO
 **Running API endpoint**
 * Open `NeuroGPT` folder and run `start_endpoint` file. 
 
-* API endpoint will be available at: `http://0.0.0.0:1337`
+* API endpoint will be available at: `http://127.0.0.1:1337/`
 
 
 ## Linux
