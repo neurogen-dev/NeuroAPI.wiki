@@ -1,6 +1,6 @@
 ## Portable version
 
-This option is perfect for those who don't want to bother with installation. Simply launch and enjoy automatic updates with just one click! [Download the archive](https://github.com/Em1tSan/NeuroGPT/archive/refs/heads/portable.zip) and unpack it into a folder whose path does not contain Cyrillic. To start, open `start_portable_webui` file. Wait for the necessary components to load, the program will automatically open in your default browser.
+This option is perfect for those who don't want to bother with installation. **No need** to download Python, etc. It's all included in the archive. Simply launch and enjoy automatic updates with just one click! [Download the archive](https://github.com/Em1tSan/NeuroGPT/archive/refs/heads/portable.zip) and unpack it into a folder whose path does not contain Cyrillic. To start, open `start_portable_webui` file. Wait for the necessary components to load, the program will automatically open in your default browser.
 
 > When using Mozilla Firefox, an error related to the profile occurs. In this case, type localhost:7860 manually in the browser's address bar.
 
@@ -44,7 +44,7 @@ This project only supports Python language version up to 3.10. That is, it is NO
   ![Screenshot](https://github.com/NealBelov/screenshots/blob/main/repo_02.png?raw=true)
 
 
-* Open `NeuroGPT` folder and run `start` file. It will create a virtual environment, install dependencies, and launch the program. NeuroGPT automatically checks for updates with each launch.
+* To start, run the `start` file in the `NeuroGPT` folder. Updates will be checked automatically every time you launch it.
 
 **Running API endpoint**
 * Open `NeuroGPT` folder and run `start_endpoint` file. 
