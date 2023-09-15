@@ -7,7 +7,7 @@ This option is perfect for those who don't want to bother with installation. **N
 Next, we will consider the installation versions.
 
 ## Windows
-This project only supports Python language version up to 3.10. That is, it is NOT COMPATIBLE with Python 3.11 and above. Moreover, its operation is not guaranteed on Python 3.9 and 3.8. This guide only considers x64-bit versions of Windows 10 and 11.
+NeuroGPT requires the installation of Python version 3.10.x. Other versions are NOT supported. This guide only considers x64-bit versions of Windows 10 and 11.
 
 **1. Install Git For Windows**
 * [Download](https://git-scm.com/download/win) and start installing git.
