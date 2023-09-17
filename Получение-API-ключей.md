@@ -8,6 +8,8 @@ _Как получить ключ:_
 
 * Перейдите на канал [#chat-twitter](https://discord.com/channels/1144812562140114964/1144812563180290180) и введите команду /token
 
+Необходимо нажать на эту кнопку, когда она появится при вводе текста
+
 ![img](https://github.com/NealBelov/screenshots/blob/main/img_w1.png?raw=true)
 
 * Откройте config.json файл и впишите ключ таким образом "daku_api_key": "КЛЮЧ"
