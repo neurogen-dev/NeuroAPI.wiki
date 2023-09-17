@@ -4,7 +4,7 @@ A detailed and simple guide to get keys from third-party API services. You can u
 
 _To get the key:_
 
-* Join [the Discord server](https://discord.gg/ju9qAe765p)](https://discord.gg/BeHk7NJvj8)
+* Join [the Discord server](https://discord.gg/ju9qAe765p)(https://discord.gg/BeHk7NJvj8)
 
 * Go to the [#chat-twitter](https://discord.com/channels/1144812562140114964/1144812563180290180) channel and type the command /token
 
