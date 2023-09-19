@@ -15,3 +15,5 @@
 * [Installing and running](https://github.com/Em1tSan/NeuroGPT/wiki/Installing-and-running)
 
 * [How to get an API Key](https://github.com/Em1tSan/NeuroGPT/wiki/How-to-get-an-API-Key)
+
+* [Generation parameters](https://github.com/Em1tSan/NeuroGPT/wiki/Generation-parameters)
