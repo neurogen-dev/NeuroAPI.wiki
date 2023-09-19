@@ -42,7 +42,7 @@ NeuroGPT requires the installation of Python version 3.10.X. Other versions are 
 </details>
 
 <details>
-<summaryDownloading and launching</summary>
+<summary>Downloading and launching</summary>
 
 * Open the command prompt in the folder where you want to place NeuroGPT
 
@@ -54,7 +54,7 @@ NeuroGPT requires the installation of Python version 3.10.X. Other versions are 
   ![Screenshot](https://github.com/NealBelov/screenshots/blob/main/repo_02.png?raw=true)
 
 
-* To start, run the start file in the NeuroGPT folder. Updates will be checked automatically every time you launch it.
+* Run the start file in the NeuroGPT folder. Updates will be checked automatically every time you launch it.
 </details>
 
 <details>
