@@ -4,7 +4,7 @@
 
 _Как получить ключ:_
 
-* Вступите в [discord сообщество](https://discord.gg/BeHk7NJvj8)
+* Вступите в [discord сообщество](https://discord.gg/dakuworks)
 
 * Перейдите на канал [#chat-twitter](https://discord.com/channels/1144812562140114964/1144812563180290180) и введите команду /token
 
