@@ -17,3 +17,5 @@
 * [How to get an API Key](https://github.com/Em1tSan/NeuroGPT/wiki/How-to-get-an-API-Key)
 
 * [Generation parameters](https://github.com/Em1tSan/NeuroGPT/wiki/Generation-parameters)
+
+* [Model descriptions](https://github.com/Em1tSan/NeuroGPT/wiki/Model-descriptions)
