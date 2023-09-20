@@ -23,3 +23,9 @@ The project has a simple system in place that allows it to recognize you as an a
 * You can actively communicate in the chat or join the voice channel [#lofi-relax](https://discord.com/channels/1144812562140114964/1152750198574030909) (microphone is muted by default) and lower the music bot. By being in the voice channel, you will automatically earn tokens. Those who want to earn additional tokens can choose not to lower the bot volume and listen to it. Periodically, the bot announces a combination of numbers, if you enter it first **in the voice channel chat**, additional tokens will be credited. To check your balance, enter the command /token in [#chat-twitter](https://discord.com/channels/1144812562140114964/1144812563180290180)
 
 ![img](https://github.com/NealBelov/screenshots/blob/main/img_x2.png?raw=true)
+
+_How tokens are spent:_
+
+* You can calculate it yourself by using [tokenizer](https://platform.openai.com/tokenizer) from OpenAI. For example, in this screenshot, you can see that the word "Hello!" will cost 2 tokens.
+
+![img](https://github.com/NealBelov/screenshots/blob/main/img_t2.png?raw=true)
