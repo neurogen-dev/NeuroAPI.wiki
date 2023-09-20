@@ -1,5 +1,8 @@
 In this article, information is provided about the most relevant models from OpenAI. All models have been trained on data up until September 2021. Keep in mind that the context is provided for the entire conversation, not just one message. You can use the OpenAI [tokenizer](https://platform.openai.com/tokenizer) for token and character counting.
 
+In NeuroGPT, models with the _neuro_ prefix work via a call to an external server, models without the prefix to a local server.
+
+
 ## GPT-3.5 family
 
 Unlike GPT-3, this model is optimized for conversational chat. GPT-3.5 has been trained using 175 billion parameters gathered from various sources. The distribution of these sources for model training is as follows:
