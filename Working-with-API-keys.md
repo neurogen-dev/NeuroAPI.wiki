@@ -1,4 +1,4 @@
-A detailed and simple guide on how to obtain keys from our partner third-party API services. You can use their models in case our models are not working.
+Detailed and simple guide to working with keys of third-party API services. You can use models from our partners if our models are not working.
 ***
 ## DakuWorks
 
