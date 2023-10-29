@@ -1,6 +1,6 @@
 # Русский язык
 
-* [Установка и запуск](https://github.com/Em1tSan/NeuroGPT/wiki/Установка-и-запуск)
+* [Установка ПК клиента](https://github.com/Em1tSan/NeuroGPT/wiki/Установка-ПК-клиента)
 
 * [Параметры генерации](https://github.com/Em1tSan/NeuroGPT/wiki/Параметры-генерации)
 
@@ -8,7 +8,7 @@
 
 # English language
 
-* [Installing and running](https://github.com/Em1tSan/NeuroGPT/wiki/Installing-and-running)
+* [Installation of PC client](https://github.com/Em1tSan/NeuroGPT/wiki/Installation-of-PC-client)
 
 * [Generation parameters](https://github.com/Em1tSan/NeuroGPT/wiki/Generation-parameters)
 
