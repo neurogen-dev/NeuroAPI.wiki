@@ -8,7 +8,7 @@
 
 # English language
 
-* [Installation of PC client](https://github.com/Em1tSan/NeuroGPT/wiki/Installation-of-PC-client)
+* [PC client installation](https://github.com/Em1tSan/NeuroGPT/wiki/PC-client-installation)
 
 * [Generation parameters](https://github.com/Em1tSan/NeuroGPT/wiki/Generation-parameters)
 
