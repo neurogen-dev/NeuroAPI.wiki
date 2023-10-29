@@ -57,14 +57,6 @@ NeuroGPT requires the installation of Python version 3.10.X. Other versions are 
 * Run the start file in the NeuroGPT folder. Updates will be checked automatically every time you launch it.
 </details>
 
-<details>
-<summary>Endpoint</summary>
-
-* Open NeuroGPT folder and run start_endpoint file
-
-* API endpoint will be available at: `http://127.0.0.1:1337/`
-</details>
-
 # Linux
 
 ### Automatic installation
@@ -129,14 +121,6 @@ First, open the terminal (ctrl+alt+t) and run the commands `sudo apt update` and
 * Run the command `python webui_ru.py`
 
 * Open `http://localhost:7860/` in your browser
-</details>
-
-<details>
-<summary>Endpoint</summary>
-
-* Run the command `python endpoint.py`
-
-* API endpoint will be available at: http://127.0.0.1:1337/
 </details>
 
 # MacOS
