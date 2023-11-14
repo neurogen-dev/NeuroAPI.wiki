@@ -1,4 +1,4 @@
-To obtain an API key, follow these steps:
+## To obtain an API key, follow these steps:
 
 1. Visit the main page of our service: [neuroapi.host](https://neuroapi.host).
 2. Choose **Login** from the menu, then click on **[Click to register](https://key.neuroapi.host/register)** to register your account.
@@ -11,3 +11,8 @@ To obtain an API key, follow these steps:
 6. Once again, click on **Token** at the top, and next to your key, click the **Copy** button.
 
 You have now successfully obtained your API key! Make sure to keep it secure and use it responsibly.
+
+## Video:
+
+https://github.com/Em1tSan/NeuroGPT/assets/70670181/a75f3aae-972e-49f7-a264-02ae165e642a
+
